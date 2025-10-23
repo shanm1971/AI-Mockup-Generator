@@ -1,0 +1,5 @@
+{
+  "name": "AI Mockup Generator",
+  "description": "An application that uses AI to generate product mockups and allows users to upload their logo to be placed on the generated images, like mugs and t-shirts, using text prompts.",
+  "requestFramePermissions": []
+}
